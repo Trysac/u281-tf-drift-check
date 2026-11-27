@@ -1,7 +1,6 @@
 # tf-drift-check
 
 ![Go Version](https://img.shields.io/badge/Go-1.23+-00ADD8?style=flat&logo=go)
-[![Go Reference](https://pkg.go.dev/badge/github.com/Trysac/u281-tf-drift-check.svg)](https://pkg.go.dev/github.com/Trysac/u281-tf-drift-check)
 [![CI](https://github.com/Trysac/u281-tf-drift-check/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u281-tf-drift-check/actions/workflows/ci.yml)
 
 Infrastructure changed by hand in a console silently diverges from Terraform state, and the
