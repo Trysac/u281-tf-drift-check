@@ -15,8 +15,9 @@ caller code --> package tfdriftcheck (repository root)
 
 - **Public API**: every exported identifier of the root package. Unexported identifiers and
   `internal/` packages may change without a major version.
-- **Errors**: invalid input returns an error; exported sentinel errors (such as `ErrBlank`) let
-  callers branch with `errors.Is`. The library never panics on input, prints or exits.
+- **Errors**: domain errors are `*Error` values with a stable `Code` (`invalid_json`,
+  `input_too_large`, `too_deep`, `unsupported_format`, `invalid_rule`) and a message; callers
+  branch with `errors.As` and the code. The library never panics on input, prints or exits.
 - **Side effects**: none. If a feature needs I/O, accept an interface (`io.Reader` or a small
   custom one) instead of opening resources, and record the choice in an ADR.
 
